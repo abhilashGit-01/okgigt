@@ -9,3 +9,7 @@ console.log("ndf");
 function a(){
     
 }
+
+const b= function(){
+    console.log("nueowf");
+}
